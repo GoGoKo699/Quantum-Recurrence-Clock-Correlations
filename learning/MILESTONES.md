@@ -85,7 +85,7 @@ Start with the [monitoring bridge](MONITORING_BRIDGE.md) to locate the readings 
 
 **Conceptual connection.** All three clocks can give identical probabilities for the two possible intervals. A pair of consecutive intervals already distinguishes their laws.
 
-**Sources.** [Clock assumptions](../science/model.md#first-return-with-a-stationary-clock) and [ring comparison](../science/examples.md#a-three-site-ring).
+**Sources.** [Clock assumptions](../science/model.md#first-return-with-a-stationary-clock) and [ring comparison](../science/examples.md#a-three-site-ring). The [plaquette comparison](../science/markov-plaquette.md#the-same-clock-with-a-different-preparation) makes the same-marginal comparison with the elapsed-time deadline.
 
 ### M07 Averaging over clock histories
 
@@ -183,7 +183,7 @@ Start with the [monitoring bridge](MONITORING_BRIDGE.md) to locate the readings 
 
 **Conceptual connection.** Each realized interval is charged even when it ends in a click. An exact factorization into mean interval and mean attempt count would require an additional argument.
 
-**Sources.** [Elapsed-time bound](../science/model.md#first-return-with-a-stationary-clock) and [experiment accounting](../science/detector-and-cost.md).
+**Sources.** [Elapsed-time bound](../science/model.md#first-return-with-a-stationary-clock) and [experiment accounting](../science/detector-and-cost.md). The [plaquette time bracket](../science/markov-plaquette.md#what-the-clock-changes) bounds a fixed-confidence deadline using the shortest and longest realized gaps.
 
 ### M15 Leakage from a resonant dark line
 
@@ -303,7 +303,7 @@ Start with the [monitoring bridge](MONITORING_BRIDGE.md) to locate the readings 
 
 **Conceptual connection.** The finite map supplies a joint limit when the clock law changes with the jitter amplitude.
 
-**Sources.** [Rare-repeat crossover](../science/examples.md#rare-repeats).
+**Sources.** [Rare-repeat crossover](../science/examples.md#rare-repeats). Compare the [additive plaquette scale](../science/markov-plaquette.md#what-the-clock-changes), where repeats open a gap at zero detuning and detuning opens a gap even in perfect alternation.
 
 ### M25 A notch with quartic leakage
 
