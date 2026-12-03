@@ -1,0 +1,20 @@
+# Quantum Recurrence Clock Correlations
+
+> Finite-dimensional monitored quantum recurrence under stationary probe timing. Interval order can retain an exact dark line, create a quadratic or quartic lifetime, or shift the crossover through rare repeats.
+
+## Read the science
+
+- [Scientific account](science/README.md): index and result locations.
+- [Clock and survival model](science/model.md): projector, initial state, stationary timing assumptions, capped mean and cost of elapsed intervals.
+- [Spectral leakage law](science/spectral-law.md): one-dark-line limit at fixed clock law, invariant graph and first-return resolvent.
+- [Finite examples](science/examples.md): same-marginal triangle comparison, joint rare-repeat scale and four-period quartic law.
+- [Detector errors and costs](science/detector-and-cost.md): report-bit errors, first-click record and independent-run resource bounds.
+- [Related work](references/related-work.md): known fixed-clock and independent-probe endpoints, and the scope of the present difference.
+
+## Learn and verify
+
+- [Milestones](learning/MILESTONES.md): 30-step map from projective instruments to timing correlations.
+- [Educational bridge](learning/MONITORING_BRIDGE.md): sections of the monitored-systems tutorial and the gap to the recurrence theorems.
+- [Verification](verification/README.md): commands, model assumptions and representative output.
+
+The fixed-law quadratic theorem and the joint rare-repeat limit have different hypotheses. A zero of the quadratic filter may yield exact protection or finite higher-order leakage. The eventual mean and the probability of reporting a return by a finite cap are distinct observables.
