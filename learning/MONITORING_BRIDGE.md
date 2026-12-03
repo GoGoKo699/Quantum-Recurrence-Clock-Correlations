@@ -29,7 +29,7 @@ For a fixed clock history put $`M_n=K_n\cdots K_1`$. Applying the anchor's unnor
 
 ```math
 \Pr(T>n\mid\tau_1,\ldots,\tau_n)
-=\operatorname{Tr}(M_n\rho_0 M_n^\dagger)
+=\mathrm{Tr}(M_n\rho_0 M_n^\dagger)
 =\frac{\lVert M_nP\rVert_F^2}{r}.
 ```
 

@@ -10,6 +10,8 @@ Yin, Wang, Tornow and Barkai study finite-cutoff recurrence near deterministic t
 
 Stochastic quantum Zeno sensing can reveal the correlations of a fluctuating Hamiltonian, as in Müller, Gherardini and Caruso. Our setting uses an external clock perturbation of the intervals and keeps the multi-dimensional no-click state between probes. The coherent bright amplitude can cancel a later direct amplitude of the same order, producing the spectral zeros.
 
+Heine, Barkai, Ziegler and Tornow, and the related analysis by Ziegler, Heine and Tornow, weaken the measurement itself through coherent coupling to an ancilla. Their no-click evolution retains amplitude along the monitored state. The report-error model here keeps the projective back-action and flips the reported bit probabilistically. A missed click therefore leaves a projected detector state, and a false click terminates a genuinely unclicked branch. The false-click crossover and bit-only probe cost are for this projective instrument with classical reporting errors.
+
 ## Sources
 
 - Grünbaum, Velázquez, Werner and Werner, *Recurrence for Discrete Time Unitary Evolutions*. [arXiv:1202.3903](https://arxiv.org/abs/1202.3903)
@@ -18,3 +20,5 @@ Stochastic quantum Zeno sensing can reveal the correlations of a fluctuating Ham
 - Yin, Wang, Tornow and Barkai, *Restart uncertainty relation for monitored quantum dynamics*, main broadening relation and Appendix 4.1. [PNAS 122, e2402912121](https://doi.org/10.1073/pnas.2402912121)
 - Liu, Tornow, Kessler and Barkai, *Fractionally quantized recurrence detection times in monitored quantum many-body systems*. [PNAS 123, e2529694123](https://doi.org/10.1073/pnas.2529694123)
 - Müller, Gherardini and Caruso, *Stochastic quantum Zeno-based detection of noise correlations*. [Sci. Rep. 6, 38650](https://doi.org/10.1038/srep38650)
+- Heine, Barkai, Ziegler and Tornow, *Quantum Walks: First Hitting Times with Weak Measurements*. [Phys. Rev. A 113, 052426](https://doi.org/10.1103/j2yb-fmw1)
+- Ziegler, Heine and Tornow, *Monitoring of quantum walks with weak measurements*, §§2.2–2.3. [arXiv:2603.26933](https://arxiv.org/abs/2603.26933)

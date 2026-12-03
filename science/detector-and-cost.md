@@ -17,7 +17,7 @@ Let $`U_j`$ be the unitary in interval $`j`$, $`k=1-\alpha`$ and $`b=1-\alpha-\b
 For rank-one $`P`$ and a stationary clock independent of the initial state, define
 
 ```math
-h_n=\mathbb E\operatorname{tr}\bigl[\mathcal S_n\cdots\mathcal S_1(I)\bigr],
+h_n=\mathbb E\mathrm{tr}\bigl[\mathcal S_n\cdots\mathcal S_1(I)\bigr],
 \qquad h_0=D.
 ```
 
