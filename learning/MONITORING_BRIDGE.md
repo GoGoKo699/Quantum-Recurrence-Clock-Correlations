@@ -2,7 +2,7 @@
 
 A particle starts at the monitored site of a three-site ring. After a prescribed interval, a detector asks whether the particle has returned. On a miss the apparatus leaves the particle in a superposition over the other sites, and the next probe acts on that state. The project asks how serial dependence changes the first-click statistics at a fixed single-interval distribution.
 
-The educational anchor is **Ryusuke Hamazaki, Ken Mochizuki, Hisanori Oshima, and Yohei Fuji, *An Introduction to Monitored Quantum Systems and Quantum Trajectories: Spectrum, Typicality, and Phases***, *Progress of Theoretical and Experimental Physics* **2026**(5), 052A01. Use the published version dated 20 March 2026. The preprint record is also available. [Publisher article](https://doi.org/10.1093/ptep/ptag055) · [arXiv:2512.19922](https://arxiv.org/abs/2512.19922)
+The educational anchor is **Ryusuke Hamazaki, Ken Mochizuki, Hisanori Oshima, and Yohei Fuji, *An Introduction to Monitored Quantum Systems and Quantum Trajectories: Spectrum, Typicality, and Phases***, *Progress of Theoretical and Experimental Physics* **2026**(5), 052A01. Use the published version dated 20 March 2026. The open version of the same reading is arXiv:2512.19922v2. [Publisher article](https://doi.org/10.1093/ptep/ptag055) · [Open version v2](https://arxiv.org/pdf/2512.19922v2)
 
 ## Where to read
 
@@ -53,5 +53,7 @@ At fixed $`N`$ the capped mean tends to one as $`\theta\to0`$. At fixed nonzero 
 2. At resonance, retain the dark line and the transient amplitudes it sends into the rest of the miss space. A later probe sees the coherent sum of its current jitter response and those earlier amplitudes. The jitter spectrum weights the squared response.
 3. Use the three-site ring to test what a fixed interval distribution permits. Alternation gives an exact surviving mode, while independent signs lift it for small nonzero jitter. In a four-level periodic example the leading response cancels and the remaining leakage starts at fourth order.
 4. Compare a single run's cap, the average number of probes actually used, and the number of fresh shots required to observe a rare tail. A readout model specifies which physical outcome occurred and which label the apparatus reports.
+
+5. In the [plaquette comparison](../science/markov-plaquette.md), use §§2.1 and 2.3 to compose four site tests into one miss operation. Apply §3.1 separately for each outgoing gap, then average over the Markov transitions. Use [M07](MILESTONES.md#m07-averaging-over-clock-histories), [M14](MILESTONES.md#m14-elapsed-time-and-probe-count), and [M24](MILESTONES.md#m24-the-joint-rare-repeat-limit) to compare the preparation, resource, and two-parameter limit with the triangle.
 
 The [project map](MILESTONES.md) links each step to the corresponding derivation. Read it alongside the selected sections when moving from measurement theory to the recurrence result.

@@ -13,6 +13,10 @@ Can the order of the probe intervals change a quantum return when their distribu
 
 Here $`\epsilon`$ is the jitter amplitude and $`N`$ is the maximum number of probes per shot. Every shot contributes through its click or its cap. The theory retains the coherent state left after a missed detection.
 
+## Sister result
+
+[Quantum-First-Detection-Cadence](https://github.com/GoGoKo699/Quantum-First-Detection-Cadence) uses the same stationary two-gap Markov law to study a different observable. Its four-probe plaquette starts from an unknown state and has a fixed-confidence elapsed-time deadline that scales as $`q/(p+\epsilon^2)`$ near resonance. An IID clock with the same gap distribution has a deadline of order $`q`$. The [clock comparison](science/markov-plaquette.md) explains how this additive crossover and the triangle's product crossover arise.
+
 ## Run or read the experiment
 
 Prepare the detector site, start the clock in a uniformly random sign, and evolve the ring between probes. After a miss, keep the undetected state and update the clock sign by the chosen repeat probability. Stop at the first reported detection or the cap. Reinitialize the state and clock for the next shot. The slow return can be studied by varying the order of just two calibrated interval settings. On a gate-based emulator the same protocol can use a three-dimensional register, fixed basis changes, interval-dependent diagonal phases, and a repeated binary site measurement. The model assumes exact unitary steps and projective site measurements, with report-bit errors treated separately.
