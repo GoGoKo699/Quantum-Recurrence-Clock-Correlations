@@ -21,14 +21,13 @@ h_n=\mathbb E\mathrm{tr}\bigl[\mathcal S_n\cdots\mathcal S_1(I)\bigr],
 \qquad h_0=D.
 ```
 
-The reported first-click attempt $`T`$, starting in state $`P`$, satisfies
+The reported first-click attempt $`T`$, starting in state $`P`$, satisfies the identities (1).
 
 ```math
 \Pr(T>n)=\frac{k h_n-h_{n+1}}{b},
 \qquad
 \mathbb E\min(T,N)=
 \frac{D-h_N-\alpha\sum_{n=0}^{N-1} h_n}{b}.
-\tag{1}
 ```
 
 Here $`b\ne0`$. The first identity follows by writing $`bP=kI-\mathcal S_0(I)`$ and shifting the $`n+1`$ interval block by stationarity. Summing the survival probabilities gives the second identity. For $`b=0`$ each report clicks with probability $`\alpha`$ independently of the ideal result, so $`\Pr(T>n)=k^n`$.
@@ -43,14 +42,13 @@ Set
 \gamma=\frac{9p}{1+p}\epsilon^2.
 ```
 
-Let $`p>0`$, $`\epsilon\to0`$, $`\alpha/\gamma\to a<\infty`$, and $`N\gamma\to s>0`$. The repeat probability may tend to zero jointly with $`\epsilon`$. The capped mean satisfies
+Let $`p>0`$, $`\epsilon\to0`$, $`\alpha/\gamma\to a<\infty`$, and $`N\gamma\to s>0`$. The repeat probability may tend to zero jointly with $`\epsilon`$. The capped mean satisfies (2).
 
 ```math
 \mathbb E\min(T,N)\longrightarrow
 \frac{2}{1-\beta}
 +
 \frac{1-\exp[-(1+a)s]}{(1-\beta)(1+a)}.
-\tag{2}
 ```
 
 Perfect alternation with the same $`\epsilon,\alpha,\beta`$ has limit $`2/(1-\beta)`$. If $`\alpha/\gamma\to\infty`$, the capped-mean difference vanishes uniformly in $`N`$. Thus a nonzero limiting contrast in (2) requires keeping the false-click rate on the intrinsic loss scale. A fixed missed-click probability changes the normalization of the mean. The leading slow loss per attempt is independent of that probability.
@@ -75,7 +73,7 @@ k/9 & 8k/9 \\
 
 At $`k=1`$ both column sums are below one for $`\beta<1`$. The dark-bright coherence multipliers have modulus at most one third at $`k=1`$, and the map erases coherences between the click and null subspaces. The eigenvalue $`k`$ therefore remains separated from the fast spectrum for sufficiently small $`\alpha`$ and $`\epsilon`$.
 
-The second-order loss of the slow eigenvalue $`\lambda`$ can be read in the $`d,u`$ block. Divide the full map by $`k`$. The direct dark-population entry is $`1-3\epsilon^2+O(\epsilon^4)`$. Its first-order perturbation feeds $`Y=i(|u\rangle\langle d|-|d\rangle\langle u|)`$ with coefficient $`\epsilon`$. The unperturbed $`Y`$ multiplier is $`(1-2p)/3`$, and the reverse first-order coefficient is $`2(1-2p)\epsilon`$. No order-one or order-$`\epsilon`$ coupling through the click population contributes to the second-order eigenvalue. Eliminating $`Y`$ gives
+The second-order loss of the slow eigenvalue $`\lambda`$ can be read in the $`d,u`$ block. Divide the full map by $`k`$. The direct dark-population entry is $`1-3\epsilon^2+O(\epsilon^4)`$. Its first-order perturbation feeds $`Y=i(|u\rangle\langle d|-|d\rangle\langle u|)`$ with coefficient $`\epsilon`$. The unperturbed $`Y`$ multiplier is $`(1-2p)/3`$, and the reverse first-order coefficient is $`2(1-2p)\epsilon`$. No order-one or order-$`\epsilon`$ coupling through the click population contributes to the second-order eigenvalue. Eliminating $`Y`$ gives expansion (3).
 
 ```math
 \frac{\lambda}{k}
@@ -85,29 +83,26 @@ The second-order loss of the slow eigenvalue $`\lambda`$ can be read in the $`d,
 +O(p\epsilon^4)
 =
 1-\gamma+O(p\epsilon^4).
-\tag{3}
 ```
 
 Uniformity of the remainder as $`p\to0`$ follows from an analytic factorization. The isolated eigenvalue is real analytic in the parameters. It is even in $`\epsilon`$ because conjugation by $`R`$ interchanges the sign labels. At $`\epsilon=0`$ it equals $`k`$ for every $`p`$. At $`p=0`$ it also equals $`k`$ for all small $`\epsilon`$. In that case the Hermitian involution $`U_+R`$ has an eigenvector inside the null subspace that agrees with $`d`$ at $`\epsilon=0`$. Its density operator is both a left and right eigenoperator of $`\mathcal M_0`$. After subtracting the quadratic term, the analytic remainder thus contains the factor $`p\epsilon^4`$.
 
-Write $`h_n=A_p\lambda^n+g_n(p)`$, where $`g_n`$ comes from the fast spectrum. The same symmetries give $`A_p=1+O(\gamma)`$ and
+Write $`h_n=A_p\lambda^n+g_n(p)`$, where $`g_n`$ comes from the fast spectrum. The same symmetries give $`A_p=1+O(\gamma)`$ and the fast remainder bound (4).
 
 ```math
 |g_n(p)-g_n(0)|\le C\gamma r^n
 \quad\text{for some }r<1.
-\tag{4}
 ```
 
 At perfect alternation the normalized dark eigenoperator gives $`A_0=1`$. At $`\epsilon=0`$, applying the map to $`I`$ populates only the diagonal dark, bright and click blocks, on which the trace evolution is independent of $`p`$. The fast difference vanishes along both axes and is even in $`\epsilon`$. One can bound the analytic factor $`p\epsilon^2`$ uniformly in $`n`$ by writing the fast powers as a resolvent integral on a fixed circle of radius $`r<1`$ around the fast spectrum and applying Cauchy bounds.
 
-Equations (1), (3) and (4) now give the survival difference
+Equations (1), (3) and (4) give the survival difference (5).
 
 ```math
 \Pr_p(T>n)-\Pr_0(T>n)
 =
 \frac{A_p(k-\lambda)}{1-\alpha-\beta}\lambda^n
 +O(\gamma r^n).
-\tag{5}
 ```
 
 Summing (5) through the cutoff gives (2). The alternating baseline tends to $`2/(1-\beta)`$ by (1) and the stable bright spectrum. When $`\alpha/\gamma\to\infty`$, the slow geometric sum is bounded by a constant times $`\gamma/(\alpha+\gamma)`$ and the fast sum is $`O(\gamma)`$.
